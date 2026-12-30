@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/180803981?s=200" width="120" alt="Osiris Labs logo" />
+  <img src="https://avatars.githubusercontent.com/u/180803981?s=200" width="120" alt="Osiris Tecnology logo" />
 
-  <h1>Osiris Labs</h1>
+  <h1>Osiris Tecnology</h1>
 
   <p><strong>We build web apps, mobile apps and backend solutions.</strong></p>
 
