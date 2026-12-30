@@ -1,8 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osiris-tecnology/.github/main/profile/assets/logo-dark.svg" />
-    <img src="https://raw.githubusercontent.com/osiris-tecnology/.github/main/profile/assets/logo-light.svg" width="340" alt="Osiris Tecnology logo" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/osiris-tecnology/.github/main/profile/assets/symbol.svg" width="140" alt="Osiris Tecnology logo" />
 
   <h1>Osiris Tecnology</h1>
 
